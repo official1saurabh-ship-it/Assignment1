@@ -2,11 +2,11 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width,initial-scale=1" />
-    <title>loome. — Cotton Weave</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>loome. — a cotton weave</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link
-      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@400;500&display=swap"
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&family=Playfair+Display:ital,wght@0,400;1,400&display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="style.css" />
@@ -14,55 +14,62 @@
   <body>
     <main class="page">
       <header class="nav">
-        <a class="logo">loome<span>.</span></a>
+        <a class="logo" href="#">loome<span>.</span></a>
         <nav>
-          <a>Home</a><a class="active">Shop</a><a>Collection</a><a>About</a
-          ><a>Contact</a>
+          <a href="#">Home</a>
+          <a class="active" href="#">Shop</a>
+          <a href="#">Collection</a>
+          <a href="#">About</a>
+          <a href="#">Contact</a>
         </nav>
         <div class="actions">
-          <button class="bag">♧<b>2</b></button
-          ><button class="hamb"><i></i><i></i></button>
+          <button class="bag" id="bagBtn">Bag <b id="bagCount">2</b></button>
+          <button class="hamb" aria-label="menu"><i></i><i></i></button>
         </div>
       </header>
 
       <section class="layout">
         <article class="copy">
-          <div class="eyebrow">♧ <span>NEW COLLECTION</span></div>
-          <h1>a cotton<br />weave</h1>
+          <div class="eyebrow">♧ New Collection — SS26</div>
+          <h1>a cotton <em>weave</em></h1>
           <div class="line"></div>
           <p class="intro">
-            Crafted from 100% organic cotton with<br />a soft, breathable feel.
-            Perfect for all<br />seasons and everyday elegance.
+            Loome started in a little workshop in Mysuru, stitching the same
+            scarves we sell today. A hundred percent organic cotton, a loose
+            weave that breathes — wear it to the market, wear it to work,
+            nobody minds.
           </p>
 
           <div class="colors">
-            <strong>colors</strong>
+            <strong>Colours</strong>
             <div>
-              <button class="swatch olive selected"></button
-              ><button class="swatch cream"></button
-              ><button class="swatch pink"></button>
+              <button class="swatch olive selected" title="Olive"></button>
+              <button class="swatch cream" title="Cream"></button>
+              <button class="swatch pink" title="Pink"></button>
             </div>
           </div>
 
           <div class="details">
             <h3>Details</h3>
             <p>
-              Lorem ipsum dolor sit amet, consectetur<br />adipisicing elit.
-              Accusamus, sapiente. Ipsam<br />maiores nemo, quidem veniam et
-              atque<br />suscipit, saepe doloribus ab molestiae<br />deserunt?
-              Totam natus eligendi neque.
+              100% organic cotton. Garment-dyed, so no two are quite the same.
+              Hand-finished hems, slightly oversized, works over a shirt or on
+              its own. Machine wash cold, hang dry, don't overthink it.
             </p>
           </div>
 
           <div class="features">
             <div>
-              <span>♧</span><b>Organic<br />Cotton</b>
+              <span>♧</span>
+              <b>Organic<br />Cotton</b>
             </div>
             <div>
-              <span>♧</span><b>Soft &amp;<br />Lightweight</b>
+              <span>♧</span>
+              <b>Soft &amp;<br />Lightweight</b>
             </div>
             <div>
-              <span>#</span><b>Handmade<br />Weave</b>
+              <span>✳</span>
+              <b>Handwoven<br />in India</b>
             </div>
           </div>
         </article>
@@ -70,23 +77,23 @@
         <article class="visual">
           <div class="vertical">cotton twill scarf<i></i></div>
           <div class="hero">
-            <img id="hero" src="assets/hero.jpg" />
+            <img id="hero" src="assets/hero.jpg" alt="loome cotton twill scarf in olive" />
             <div class="price">$488</div>
-            <div class="rating">Rating &nbsp; ★ ★ ★ ★ ★</div>
+            <div class="rating" aria-label="4.8 out of 5">Rating 4.8 ★★★★★</div>
             <button id="add" class="add">♧<span>Add to bag</span></button>
           </div>
           <div class="thumbs">
             <button class="thumb active" data-src="assets/hero.jpg">
-              <img src="assets/thumb1.jpg" />
+              <img src="assets/thumb1.jpg" alt="olive scarf" />
             </button>
             <button class="thumb" data-src="assets/thumb2.jpg">
-              <img src="assets/thumb2.jpg" />
+              <img src="assets/thumb2.jpg" alt="scarf detail" />
             </button>
             <button class="thumb" data-src="assets/thumb3.jpg">
-              <img src="assets/thumb3.jpg" />
+              <img src="assets/thumb3.jpg" alt="scarf worn" />
             </button>
             <button class="thumb" data-src="assets/thumb4.jpg">
-              <img src="assets/thumb4.jpg" />
+              <img src="assets/thumb4.jpg" alt="fabric close-up" />
             </button>
           </div>
         </article>
